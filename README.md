@@ -23,7 +23,7 @@ Built with **HTML, CSS, and Vanilla JavaScript**, it features a clean UI, dark m
 ---
 
 ## 🖼️ Preview
-
+live demo : https://salem83-dev.github.io/AI-Text-Analyzer/
 > Add a screenshot here (recommended)
 
 ```md
